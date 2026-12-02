@@ -1,0 +1,12 @@
+{
+  "name": "harvest",
+  "description": "The harvest workflow plugin, installed from this repository.",
+  "owner": { "name": "orkan" },
+  "plugins": [
+    {
+      "name": "harvest",
+      "source": "./plugin",
+      "description": "An agentic development workflow: a way of working, and four procedures over a small set of project docs."
+    }
+  ]
+}
